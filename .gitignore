@@ -1,0 +1,42 @@
+# CREDENCIAIS E DADOS SENSÍVEIS
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# CACHE DO PYTHON
+__pycache__/
+*.py[cod]
+
+# AMBIENTES VIRTUAIS
+venv/
+.venv/
+env/
+
+# PYINSTALLER
+build/
+dist/
+*.spec
+*.exe
+
+# BACKUPS E BANCOS DE DADOS LOCAIS
+*.backup
+*.dump
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+!database/schema.sql
+
+# LOGS
+*.log
+
+# CONFIGURAÇÕES LOCAIS
+.vscode/
+.idea/
+
+# ARQUIVOS DO SISTEMA OPERACIONAL
+Thumbs.db
+.DS_Store
